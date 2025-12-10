@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://github.com/your-org/repo-name/wiki
+    about: Check out our documentation for answers to common questions
+  - name: Discussions
+    url: https://github.com/your-org/repo-name/discussions
+    about: Have a question? Start a discussion with the community
